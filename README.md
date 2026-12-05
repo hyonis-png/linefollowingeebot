@@ -10,8 +10,7 @@ The robot traverses an unknown black-tape maze, records every intersection and b
 
 Watch the robot navigate the maze on YouTube:
 
-[![Watch the Demo](https://img.shields.io/badge/YouTube-Watch%20Demo-red?style=for-the-badge&logo=youtube)]([https://youtu.be](https://youtu.be/ap7HTTGOHIM)/YOUR_VIDEO_LINK_HERE)
-
+[![Watch the Demo](https://img.shields.io/badge/YouTube-Watch%20Demo-red?style=for-the-badge&logo=youtube)](https://youtu.be/ap7HTTGOHIM)
 ---
 
 ## Key Features
