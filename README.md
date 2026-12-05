@@ -80,3 +80,6 @@ Fixed timer delays caused the robot to under-rotate (~120° instead of 180°) on
 2. Press and release the **front bumper** to begin maze exploration (`S:F`).
 3. At the destination, press the **rear bumper** to stop (`S:D`).
 4. Press and release the **rear bumper** again to spin 180° and run the inverted return path back to the start (`S:R`).
+
+
+   > **Academic Integrity Notice:** This repository is shared strictly for portfolio and educational reference. If you are currently taking **COE538** (or a similar microprocessor systems course), **do not copy or submit this code as your own work**—doing so violates academic integrity policies and may result in plagiarism penalties.
